@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="태국어 매일 퀴즈 앱 아이콘">
+  <defs>
+    <linearGradient id="tqGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0F3D5E"/><stop offset="55%" stop-color="#16658C"/><stop offset="100%" stop-color="#0D9488"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#tqGrad)"/><rect x="84" y="76" width="344" height="268" rx="80" fill="#FFFFFF"/><path d="M148 322 L126 434 L250 334 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round"/><path d="M65 0V167Q65 230 90.0 264.0Q115 298 161 312L162 316L55 355V381Q55 430 84.0 471.0Q113 512 169.5 536.5Q226 561 307 561Q420 561 487.0 508.5Q554 456 554 350V0H404V341Q404 391 377.5 416.0Q351 441 303 441Q257 441 234.0 421.5Q211 402 209 374L298 333L287 268Q251 266 233.0 242.0Q215 218 215 177V0Z" fill="#0F3D5E" transform="translate(174.58 354.00) scale(0.267380 -0.267380)"/>
+</svg>

@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>태국어 매일 퀴즈</title>
+<meta name="description" content="초급·중급·고급 일상 태국어 표현 70개를 매일 5문제씩. 발음 듣기, 오답 복습, 단어장까지 한 번에.">
+<meta name="theme-color" content="#0F3D5E">
+<meta name="color-scheme" content="light dark">
+<meta name="application-name" content="태국어 매일 퀴즈">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="태국어 퀴즈">
+<link rel="canonical" href="https://smileljw-lang.github.io/thai-quiz/">
+<meta property="og:title" content="태국어 매일 퀴즈">
+<meta property="og:description" content="초급·중급·고급 일상 태국어 표현 70개를 매일 5문제씩. 발음 듣기, 오답 복습, 단어장까지 한 번에.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://smileljw-lang.github.io/thai-quiz/">
+<meta property="og:site_name" content="태국어 매일 퀴즈">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://smileljw-lang.github.io/thai-quiz/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="태국어 매일 퀴즈 — 초급·중급·고급 생활 표현 70개, 매일 5문제">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="태국어 매일 퀴즈">
+<meta name="twitter:description" content="초급·중급·고급 일상 태국어 표현 70개를 매일 5문제씩. 발음 듣기, 오답 복습, 단어장까지 한 번에.">
+<meta name="twitter:image" content="https://smileljw-lang.github.io/thai-quiz/og-image.png">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root {
+  --ground: #F6F7F9;
+  --card: #FFFFFF;
+  --fill: #F1F3F5;
+  --text: #111214;
+  --quiet: #6B7078;
+  --faint: #9AA0A8;
+  --key: #111214;
+  --on-key: #FFFFFF;
+  --green: #15803D;
+  --green-bg: rgba(21, 128, 61, 0.12);
+  --red: #C81E1E;
+  --red-bg: rgba(200, 30, 30, 0.12);
+  --amber: #B45309;
+  --amber-bg: rgba(180, 83, 9, 0.12);
+  --radius-card: 20px;
+  --radius-in: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #101114;
+    --card: #1B1D22;
+    --fill: rgba(255, 255, 255, 0.08);
+    --text: #F4F5F7;
+    --quiet: #B6BAC4;
+    --faint: #7E8490;
+    --key: #F4F5F7;
+    --on-key: #111214;
+    --green: #4ADE80;
+    --green-bg: rgba(74, 222, 128, 0.16);
+    --red: #F87171;
+    --red-bg: rgba(248, 113, 113, 0.16);
+    --amber: #FBBF24;
+    --amber-bg: rgba(251, 191, 36, 0.16);
+  }
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--ground);
+  color: var(--text);
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+}
+body {
+  padding: 16px 16px calc(32px + env(safe-area-inset-bottom));
+}
+.wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.glyph {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+.top-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 2px 2px;
+}
+.top-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.top-title .app-icon {
+  width: 34px;
+  height: 34px;
+  display: block;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+.top-title h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.date-pill {
+  font-size: 13px;
+  color: var(--quiet);
+  white-space: nowrap;
+}
+.hero {
+  background: linear-gradient(135deg, #0F3D5E 0%, #16658C 55%, #0D9488 100%);
+  color: #FFFFFF;
+  border-radius: var(--radius-card);
+  padding: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.hero-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+.hero-label {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.78);
+  margin-bottom: 4px;
+}
+.hero-num {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+.hero-unit {
+  font-size: 20px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.75);
+  margin-left: 3px;
+}
+.hero-stats {
+  display: flex;
+  gap: 16px;
+  text-align: right;
+}
+.hero-stat-val {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.hero-stat-lbl {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.72);
+}
+.track {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+  overflow: hidden;
+}
+.track-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: #FFFFFF;
+  transition: width 200ms ease-out;
+}
+.seg {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: var(--card);
+  border-radius: 14px;
+  padding: 4px;
+  gap: 4px;
+}
+.seg button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--quiet);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 44px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: transform 120ms ease-out, background 160ms ease-out, color 160ms ease-out;
+}
+.seg button:active { transform: scale(0.97); }
+.seg button.active {
+  background: var(--key);
+  color: var(--on-key);
+}
+.level-seg {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: var(--card);
+  border-radius: 14px;
+  padding: 4px;
+  gap: 4px;
+}
+.level-seg button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--quiet);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  min-height: 40px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  transition: transform 120ms ease-out, background 160ms ease-out, color 160ms ease-out;
+}
+.level-seg button:active { transform: scale(0.97); }
+.level-seg button.active {
+  background: var(--key);
+  color: var(--on-key);
+}
+.badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: var(--red-bg);
+  color: var(--red);
+}
+.seg button.active .badge {
+  background: rgba(128,128,128,0.28);
+  color: var(--on-key);
+}
+.card {
+  background: var(--card);
+  border-radius: var(--radius-card);
+  padding: 20px;
+}
+.chips {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  min-width: 0;
+  scrollbar-width: none;
+}
+.chips::-webkit-scrollbar { display: none; }
+.chip {
+  appearance: none;
+  border: 0;
+  background: var(--card);
+  color: var(--quiet);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0 14px;
+  min-height: 36px;
+  border-radius: 999px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 120ms ease-out, background 150ms ease-out, color 150ms ease-out;
+}
+.chip:active { transform: scale(0.97); }
+.chip.active {
+  background: var(--key);
+  color: var(--on-key);
+}
+.q-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.q-meta-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.lv-pill {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.lv-basic { background: var(--green-bg); color: var(--green); }
+.lv-mid { background: var(--amber-bg); color: var(--amber); }
+.lv-high { background: var(--red-bg); color: var(--red); }
+.q-tag {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--quiet);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mode-toggle {
+  appearance: none;
+  border: 0;
+  background: var(--fill);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 0 12px;
+  min-height: 34px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: transform 120ms ease-out;
+}
+.mode-toggle:active { transform: scale(0.97); }
+.q-stage {
+  text-align: center;
+  padding: 8px 4px 18px;
+}
+.q-prompt {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  margin: 0 0 8px;
+  text-wrap: balance;
+}
+.q-sub {
+  font-size: 14px;
+  color: var(--quiet);
+  margin: 0 0 2px;
+}
+.q-roman {
+  font-size: 12px;
+  color: var(--faint);
+  margin: 0;
+}
+.speak-btn {
+  appearance: none;
+  border: 0;
+  background: var(--fill);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  margin-top: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: transform 120ms ease-out;
+}
+.speak-btn:active { transform: scale(0.97); }
+.tts-note {
+  font-size: 12px;
+  color: var(--amber);
+  margin-top: 8px;
+  min-height: 16px;
+}
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+.opt {
+  appearance: none;
+  border: 0;
+  background: var(--fill);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+  min-height: 54px;
+  padding: 12px 16px;
+  border-radius: var(--radius-in);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  line-height: 1.35;
+  transition: transform 120ms ease-out, background 150ms ease-out, color 150ms ease-out;
+}
+.opt:active:not(:disabled) { transform: scale(0.98); }
+.opt:disabled { cursor: default; }
+.opt.correct {
+  background: var(--green-bg);
+  color: var(--green);
+}
+.opt.wrong {
+  background: var(--red-bg);
+  color: var(--red);
+}
+.opt-sub {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--quiet);
+  margin-top: 2px;
+}
+.opt.correct .opt-sub, .opt.wrong .opt-sub {
+  color: inherit;
+  opacity: 0.85;
+}
+.explain {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: var(--radius-in);
+  background: var(--fill);
+  font-size: 14px;
+  line-height: 1.55;
+}
+.explain-head {
+  font-weight: 700;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.explain-head.ok { color: var(--green); }
+.explain-head.no { color: var(--red); }
+.explain-ex {
+  margin-top: 8px;
+  padding-top: 8px;
+  font-size: 13px;
+  color: var(--text);
+}
+.explain-detail {
+  color: var(--quiet);
+  font-size: 13px;
+  margin-top: 6px;
+}
+.primary-btn {
+  appearance: none;
+  border: 0;
+  background: var(--key);
+  color: var(--on-key);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  min-height: 50px;
+  width: 100%;
+  border-radius: var(--radius-in);
+  margin-top: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: transform 120ms ease-out;
+}
+.primary-btn:active { transform: scale(0.98); }
+.ghost-btn {
+  appearance: none;
+  border: 0;
+  background: var(--fill);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 46px;
+  width: 100%;
+  border-radius: var(--radius-in);
+  margin-top: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: transform 120ms ease-out;
+}
+.ghost-btn:active { transform: scale(0.98); }
+.done-box {
+  text-align: center;
+  padding: 20px 8px 8px;
+}
+.done-score {
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 4px 0;
+}
+.done-msg {
+  font-size: 15px;
+  color: var(--quiet);
+  margin: 0 0 18px;
+}
+.search-wrap {
+  position: relative;
+  margin-bottom: 12px;
+}
+.search-wrap svg {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--faint);
+  pointer-events: none;
+}
+.search-input {
+  appearance: none;
+  border: 0;
+  width: 100%;
+  min-height: 46px;
+  border-radius: var(--radius-in);
+  background: var(--fill);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 15px;
+  padding: 0 14px 0 42px;
+  outline: none;
+}
+.search-input:focus {
+  box-shadow: 0 0 0 2px var(--key);
+}
+.list {
+  display: flex;
+  flex-direction: column;
+}
+.v-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 2px;
+  cursor: pointer;
+  min-height: 54px;
+  transition: opacity 120ms ease-out;
+}
+.v-row:active { opacity: 0.65; }
+.v-main {
+  min-width: 0;
+  flex: 1;
+}
+.v-th {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.v-pron {
+  font-size: 12px;
+  color: var(--quiet);
+  margin-top: 2px;
+}
+.v-right {
+  text-align: right;
+  flex-shrink: 0;
+  max-width: 48%;
+}
+.v-ko {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.v-meta-line {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+  margin-top: 3px;
+}
+.v-cat {
+  font-size: 11px;
+  color: var(--faint);
+}
+.v-row.learned .v-th::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green);
+  margin-left: 6px;
+  vertical-align: middle;
+}
+.empty {
+  text-align: center;
+  padding: 36px 12px;
+  color: var(--quiet);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.tip-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+  background: var(--card);
+  border-radius: var(--radius-card);
+  padding: 15px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 50px;
+  transition: transform 120ms ease-out;
+}
+.tip-copy { min-width: 0; }
+.tip-icon { color: var(--quiet); }
+.tip-btn {
+  appearance: none;
+  border: 0;
+  background: var(--key);
+  color: var(--on-key);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 120ms ease-out;
+}
+.tip-btn:active { transform: scale(0.97); }
+.tip-sub {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--quiet);
+  margin-top: 2px;
+  line-height: 1.5;
+}
+.hide { display: none !important; }
+@media (min-width: 640px) {
+  body { padding: 24px 20px calc(40px + env(safe-area-inset-bottom)); }
+  .hero { padding: 24px; }
+  .card { padding: 24px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top-header">
+    <div class="top-title">
+      <svg class="app-icon" viewBox="0 0 512 512" role="img" aria-label="태국어 매일 퀴즈 아이콘"><defs><linearGradient id="tqIconGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0F3D5E"/><stop offset="55%" stop-color="#16658C"/><stop offset="100%" stop-color="#0D9488"/></linearGradient></defs><rect width="512" height="512" rx="116" fill="url(#tqIconGrad)"/><rect x="84" y="76" width="344" height="268" rx="80" fill="#FFFFFF"/><path d="M148 322 L126 434 L250 334 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round"/><path d="M65 0V167Q65 230 90.0 264.0Q115 298 161 312L162 316L55 355V381Q55 430 84.0 471.0Q113 512 169.5 536.5Q226 561 307 561Q420 561 487.0 508.5Q554 456 554 350V0H404V341Q404 391 377.5 416.0Q351 441 303 441Q257 441 234.0 421.5Q211 402 209 374L298 333L287 268Q251 266 233.0 242.0Q215 218 215 177V0Z" fill="#0F3D5E" transform="translate(174.58 354.00) scale(0.267380 -0.267380)"/></svg>
+      <h1>태국어 매일 퀴즈</h1>
+    </div>
+    <div class="date-pill" id="todayLabel"></div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-row">
+      <div>
+        <div class="hero-label" id="heroLabel">오늘의 퀴즈</div>
+        <div class="hero-num"><span id="heroDone">0</span><span class="hero-unit">/ 5문제</span></div>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-val" id="heroStreak">0일</div>
+          <div class="hero-stat-lbl">연속</div>
+        </div>
+        <div>
+          <div class="hero-stat-val" id="heroMastered">0/70</div>
+          <div class="hero-stat-lbl">익힘</div>
+        </div>
+      </div>
+    </div>
+    <div class="track"><div class="track-fill" id="heroBar" style="width:0%"></div></div>
+  </section>
+
+  <div class="level-seg" id="levelSeg" aria-label="난이도 선택">
+    <button type="button" data-level="전체">전체</button>
+    <button type="button" data-level="초급">초급</button>
+    <button type="button" data-level="중급">중급</button>
+    <button type="button" data-level="고급">고급</button>
+  </div>
+
+  <nav class="seg" aria-label="화면 전환">
+    <button type="button" data-tab="quiz" class="active">
+      <svg class="glyph" style="width:16px;height:16px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/></svg>
+      <span>오늘 퀴즈</span>
+    </button>
+    <button type="button" data-tab="wrong">
+      <svg class="glyph" style="width:16px;height:16px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>
+      <span>오답</span>
+      <span class="badge hide" id="wrongBadge">0</span>
+    </button>
+    <button type="button" data-tab="vocab">
+      <svg class="glyph" style="width:16px;height:16px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+      <span>단어장</span>
+    </button>
+  </nav>
+
+  <div class="chips" id="catChips"></div>
+
+  <main id="quizView" class="card"></main>
+  <main id="wrongView" class="card hide"></main>
+  <main id="vocabView" class="card hide">
+    <div class="search-wrap">
+      <svg class="glyph" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="vocabSearch" class="search-input" placeholder="뜻, 태국어, 발음 검색">
+    </div>
+    <div class="list" id="vocabList"></div>
+  </main>
+
+  <div class="tip-link" id="installTip">
+    <div class="tip-copy">
+      <div>홈 화면에 추가하면 앱처럼 쓸 수 있어요</div>
+      <div class="tip-sub">브라우저 메뉴에서 '홈 화면에 추가'를 누르면 돼요. (iPhone은 공유 → 홈 화면에 추가) 오늘 푼 기록과 익힘 표시는 이 기기에 저장돼요.</div>
+    </div>
+    <button type="button" class="tip-btn hide" id="installBtn">홈 화면에 추가</button>
+    <svg class="glyph tip-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+  </div>
+</div>
+
+<script>
+const DAILY_GOAL = 5;
+
+const WORDS = [
+  // ================= 초급 (20) =================
+  { id: "b01", level: "초급", cat: "인사·기본", th: "ไม่เป็นไร", pron: "마이 뻰 라이", rom: "mâi pen rai", ko: "괜찮아요 / 천만에요", ex: "ขอโทษนะที่มาสาย — ไม่เป็นไรเลยครับ", note: "사과나 감사를 받았을 때 가장 자주 쓰는 일상 만능 표현이에요." },
+  { id: "b02", level: "초급", cat: "인사·기본", th: "ไม่เข้าใจ", pron: "마이 카오 짜이", rom: "mâi khâo jai", ko: "이해가 안 돼요", ex: "เมื่อกี้ไม่เข้าใจครับ ช่วยพูดอีกครั้งได้ไหม", note: "เข้าใจ(이해하다) 앞에 ไม่를 붙인 부정 표현." },
+  { id: "b03", level: "초급", cat: "인사·기본", th: "พูดช้าๆ หน่อย", pron: "풋 차차 너이", rom: "phûut cháa-cháa nɔ̀ɔi", ko: "천천히 말씀해 주세요", ex: "พูดช้าๆ หน่อยได้ไหมครับ ผมฟังไม่ทัน", note: "หน่อย는 말을 부드럽게 해 주는 쿠션어예요." },
+  { id: "b04", level: "초급", cat: "인사·기본", th: "ห้องน้ำอยู่ที่ไหน", pron: "헝남 유 티나이", rom: "hɔ̂ɔng-náam yùu thîi-nǎi", ko: "화장실이 어디예요?", ex: "ขอโทษครับ ห้องน้ำอยู่ที่ไหนครับ", note: "앞에 장소 명사만 바꿔도 그대로 쓸 수 있는 핵심 질문." },
+  { id: "b05", level: "초급", cat: "식당·카페", th: "ไม่เผ็ด", pron: "마이 펫", rom: "mâi phèt", ko: "안 맵게 해주세요", ex: "เอาส้มตำจานนึง ไม่เผ็ดนะครับ", note: "덜 맵게는 เผ็ดน้อย(펫 너이)." },
+  { id: "b06", level: "초급", cat: "식당·카페", th: "ไม่ใส่ผักชี", pron: "마이 싸이 팍치", rom: "mâi sài phàk-chii", ko: "고수 빼주세요", ex: "ก๋วยเตี๋ยวชามนึง ไม่ใส่ผักชีครับ", note: "ไม่ใส่ 뒤에 빼고 싶은 재료를 넣으면 돼요." },
+  { id: "b07", level: "초급", cat: "식당·카페", th: "หวานน้อย", pron: "완 너이", rom: "wǎan nɔ̀ɔi", ko: "덜 달게 해주세요", ex: "ชานมเย็นแก้วหนึ่ง หวานน้อยครับ", note: "태국 카페 주문할 때 거의 필수. 안 달게는 ไม่หวาน." },
+  { id: "b08", level: "초급", cat: "식당·카페", th: "เก็บเงินด้วยครับ", pron: "껩응언 두어이 큽", rom: "kèp ngən dûai khráp", ko: "계산해 주세요", ex: "น้องครับ เก็บเงินด้วยครับ", note: "가볍게는 เช็กบิล(첵빈)이라고 해도 돼요." },
+  { id: "b09", level: "초급", cat: "식당·카페", th: "กินที่ร้าน / กลับบ้าน", pron: "낀 티 란 / 끌랍 반", rom: "kin thîi ráan / klàp bâan", ko: "매장 식사 / 포장해 가기", ex: "อันนี้กินที่ร้าน หรือกลับบ้านครับ", note: "직원이 주문 받을 때 거의 매번 물어보는 문구예요." },
+  { id: "b10", level: "초급", cat: "식당·카페", th: "น้ำเปล่า / น้ำแข็ง", pron: "남 쁠라오 / 남 캥", rom: "náam plào / náam khɛ̌ng", ko: "생수 / 얼음", ex: "ขอน้ำเปล่ากับน้ำแข็งด้วยครับ", note: "태국 식당은 생수·얼음을 따로 주문하는 경우가 많아요." },
+  { id: "b11", level: "초급", cat: "이동·길찾기", th: "ตรงไป", pron: "뜨롱 빠이", rom: "trong pai", ko: "직진하세요", ex: "ตรงไปอีกนิด แล้วค่อยเลี้ยวซ้ายครับ", note: "택시·오토바이 탈 때 방향 지시 기본어." },
+  { id: "b12", level: "초급", cat: "이동·길찾기", th: "เลี้ยวซ้าย / เลี้ยวขวา", pron: "리아오 싸이 / 리아오 콰", rom: "líiao sáai / líiao khwǎa", ko: "좌회전 / 우회전하세요", ex: "แยกหน้าเลี้ยวขวาเลยครับ", note: "ซ้าย 왼쪽, ขวา 오른쪽." },
+  { id: "b13", level: "초급", cat: "이동·길찾기", th: "จอดที่นี่", pron: "쩟 티니", rom: "jɔ̀ɔt thîi-nîi", ko: "여기 세워 주세요", ex: "พี่ครับ จอดหน้าเซเว่นก็ได้ครับ", note: "จอดตรงนี้(쩟 뜨롱니)도 자주 써요." },
+  { id: "b14", level: "초급", cat: "이동·길찾기", th: "กี่นาที", pron: "끼 나티", rom: "kìi naa-thii", ko: "몇 분 걸려요?", ex: "จากที่นี่ไปสนามบินประมาณกี่นาทีครับ", note: "대기 시간·이동 시간 물을 때 편해요." },
+  { id: "b15", level: "초급", cat: "쇼핑·일상", th: "เท่าไหร่ครับ", pron: "타오라이 큽", rom: "thâo-rài khráp", ko: "얼마예요?", ex: "ตัวนี้ราคาเท่าไหร่ครับ", note: "총액 물을 땐 ทั้งหมดเท่าไหร่(탕못 타오라이)." },
+  { id: "b16", level: "초급", cat: "쇼핑·일상", th: "ลดได้ไหม", pron: "롯 다이 마이", rom: "lót dâi mǎi", ko: "조금 깎아 주실 수 있나요?", ex: "ถ้าเอาสองชิ้น ลดได้ไหมครับ", note: "야시장·소매점에서 부담 없이 쓰는 흥정 표현." },
+  { id: "b17", level: "초급", cat: "쇼핑·일상", th: "ดูเฉยๆ", pron: "두 처이처이", rom: "duu chə̌əi-chə̌əi", ko: "그냥 구경만 할게요", ex: "ขอบคุณครับ ขอเดินดูเฉยๆ ก่อนนะ", note: "점원이 붙었을 때 미소 지으며 말하기 좋아요." },
+  { id: "b18", level: "초급", cat: "쇼핑·일상", th: "รับบัตรไหม", pron: "랍 밧 마이", rom: "ráp bàt mǎi", ko: "카드 결제 되나요?", ex: "ที่นี่รับบัตรไหม หรือรับแค่สแกน", note: "요즘은 QR 스캔 결제(สแกนจ่าย)가 아주 보편적이에요." },
+  { id: "b19", level: "초급", cat: "쇼핑·일상", th: "ขอถุงหน่อย", pron: "커 퉁 너이", rom: "khɔ̌ɔ thǔng nɔ̀ɔi", ko: "봉투 좀 주세요", ex: "ใส่ถุงให้ด้วยครับ ขอบคุณครับ", note: "편의점·마트에서 유용한 표현." },
+  { id: "b20", level: "초급", cat: "쇼핑·일상", th: "กี่โมงแล้ว", pron: "끼 몽 래오", rom: "kìi moong lɛ́ɛo", ko: "지금 몇 시예요?", ex: "ตอนนี้กี่โมงแล้วครับ เดี๋ยวจะสาย", note: "시간 확인 기본 표현." },
+
+  // ================= 중급 (20) =================
+  { id: "m01", level: "중급", cat: "일상 회화", th: "แล้วแต่เลย", pron: "래오 때 러이", rom: "lɛ́ɛo tɛ̀ɛ ləəi", ko: "편한 대로 해요 / 상관없어요", ex: "เย็นนี้จะกินอะไรก็ได้ แล้วแต่เลย", note: "상대 선택에 맞춰 줄 때 정말 많이 쓰이는 태국식 자연스러운 말." },
+  { id: "m02", level: "중급", cat: "일상 회화", th: "เดี๋ยวค่อยคุยกัน", pron: "디아오 커이 쿠이 깐", rom: "dǐao khɔ̂ɔi khui kan", ko: "이따가 천천히 얘기해요", ex: "ตอนนี้ยุ่งอยู่นิดนึง เดี๋ยวค่อยคุยกันนะ", note: "ค่อย가 들어가면 '서두르지 말고 차근차근 나중에'라는 결이 살아요." },
+  { id: "m03", level: "중급", cat: "일상 회화", th: "ไม่ค่อยมีเวลา", pron: "마이 커이 미 웰라", rom: "mâi khɔ̂ɔi mii wee-laa", ko: "시간이 별로 없어요", ex: "ช่วงนี้ไม่ค่อยมีเวลาพักผ่อนเลย", note: "ไม่ค่อย는 '그다지 ~하지 않다'로 그냥 ไม่보다 훨씬 부드러운 부정이에요." },
+  { id: "m04", level: "중급", cat: "일상 회화", th: "เกือบไปแล้ว", pron: "끄압 빠이 래오", rom: "kʉ̀ap pai lɛ́ɛo", ko: "하마터면 큰일 날 뻔했어요", ex: "เกือบไปแล้วนะ เมื่อกี้ลืมเช็กราคา", note: "간신히 실수나 사고를 피했을 때 터지는 일상 감탄사." },
+  { id: "m05", level: "중급", cat: "일상 회화", th: "ชินแล้ว", pron: "친 래오", rom: "chin lɛ́ɛo", ko: "이제 익숙해졌어요", ex: "อยู่เมืองไทยมานาน เรื่องรถติดชินแล้ว", note: "환경·습관·음식 등에 적응했을 때 쓰는 자연스러운 표현." },
+  { id: "m06", level: "중급", cat: "일상 회화", th: "แล้วจะแจ้งอีกที", pron: "래오 짜 쨍 익 티", rom: "lɛ́ɛo jà jɛ̂ɛng ìik thii", ko: "확인하고 다시 알려 드릴게요", ex: "ขอเช็กสต็อกก่อน แล้วจะแจ้งอีกทีนะครับ", note: "일상과 비즈니스 사이에서 두루 쓰이는 깔끔한 마무리 멘트." },
+  { id: "m07", level: "중급", cat: "일상 회화", th: "นึกว่า", pron: "늑 와", rom: "nʉ́k wâa", ko: "~인 줄 알았어요", ex: "นึกว่าร้านนี้ปิดวันจันทร์ซะอีก", note: "실제와 다르게 착각·추측했을 때 시작하는 핵심 패턴." },
+  { id: "m08", level: "중급", cat: "일상 회화", th: "พอดีเลย", pron: "퍼디 러이", rom: "phɔɔ-dii ləəi", ko: "딱 맞네요 / 마침 잘됐네요", ex: "มาถึงพอดีเลย เรากำลังจะออกพอดี", note: "사이즈·타이밍·수량이 딱 맞아떨어질 때 씁니다." },
+  { id: "m09", level: "중급", cat: "일상 회화", th: "รบกวนหน่อยครับ", pron: "롭꾸언 너이 큽", rom: "róp-kuan nɔ̀ɔi khráp", ko: "번거로우시겠지만 부탁 좀 드립니다", ex: "รบกวนเช็กให้อีกรอบได้ไหมครับ", note: "ช่วย보다 한 단계 정중하게 부탁을 꺼내는 태국식 예의 표현." },
+  { id: "m10", level: "중급", cat: "일상 회화", th: "ไม่สะดวก", pron: "마이 싸두억", rom: "mâi sà-dùak", ko: "여의치 않아요 / 불편해요", ex: "พรุ่งนี้เช้าไม่สะดวกครับ ขอเป็นบ่ายได้ไหม", note: "정중하게 거절하거나 일정 조정을 요청할 때 ต้อง보다 세련돼요." },
+  { id: "m11", level: "중급", cat: "감정·구어", th: "เบื่อ", pron: "브아", rom: "bʉ̀a", ko: "질리다 / 지겹다 / 심심하다", ex: "ฝนตกทุกวันเลย น่าเบื่อมาก", note: "지루함뿐 아니라 같은 일에 질릴 때도 자주 써요." },
+  { id: "m12", level: "중급", cat: "감정·구어", th: "อารมณ์เสีย", pron: "아롬 씨아", rom: "aa-rom sǐa", ko: "기분이 상하다 / 짜증 나다", ex: "เจอรถติดหนักๆ เช้านี้เลยอารมณ์เสียนิดหน่อย", note: "분노(โกรธ)까지는 아니지만 기분이 확 가라앉았을 때." },
+  { id: "m13", level: "중급", cat: "감정·구어", th: "หงุดหงิด", pron: "응웃응잇", rom: "ngùt-ngìt", ko: "신경 쓰이고 짜증나다", ex: "เน็ตช้ามาก ทำเอารู้สึกหงุดหงิดเลย", note: "자잘한 불편이 쌓여 거슬리는 상태예요." },
+  { id: "m14", level: "중급", cat: "감정·구어", th: "โล่งใจ", pron: "롱짜이", rom: "lôong jai", ko: "마음이 놓이다 / 안도하다", ex: "ของส่งถึงแล้ว โล่งใจเลย", note: "걱정하던 일이 잘 풀려 속이 후련할 때 써요." },
+  { id: "m15", level: "중급", cat: "감정·구어", th: "คุ้มค่า", pron: "쿰카", rom: "khûm-khâa", ko: "가성비 좋다 / 값어치하다", ex: "จ่ายแพงหน่อยแต่ใช้งานทน คุ้มค่ามาก", note: "아끼다(ประหยัด)와 달리 비용 대비 만족이 클 때 씁니다." },
+  { id: "m16", level: "중급", cat: "감정·구어", th: "ฟิน", pron: "핀", rom: "fin", ko: "너무 좋다 / 황홀하다 (만족감 최고)", ex: "ได้กินของอร่อยตอนหิวๆ นี่ฟินสุดๆ", note: "음식·여행·휴식 등 일상에서 행복감을 느낄 때 찰떡." },
+  { id: "m17", level: "중급", cat: "연결·문형", th: "ก็เลย", pron: "꺼 러이", rom: "kɔ̂ɔ ləəi", ko: "그래서 / 그러다 보니", ex: "เมื่อคืนนอนดึก วันนี้ก็เลยง่วงมาก", note: "구어에서 인과관계를 가장 자연스럽게 잇는 연결어." },
+  { id: "m18", level: "중급", cat: "연결·문형", th: "ทั้งๆ ที่", pron: "탕탕 티", rom: "tháng-tháng thîi", ko: "~임에도 불구하고", ex: "ทั้งๆ ที่รู้ว่าแพง แต่ก็ยังซื้อ", note: "기대와 반대되는 결과를 강조할 때 아주 자연스러워요." },
+  { id: "m19", level: "중급", cat: "연결·문형", th: "เผื่อ", pron: "프아", rom: "phʉ̀a", ko: "혹시 몰라 ~할 경우를 대비해", ex: "เอาร่มไปด้วยนะ เผื่อฝนตกตอนเย็น", note: "준비성 있는 일상 말투에서 빠지지 않는 단어예요." },
+  { id: "m20", level: "중급", cat: "연결·문형", th: "ในที่สุด", pron: "나이 티 쑷", rom: "nai thîi-sùt", ko: "결국 / 마침내", ex: "รออยู่ตั้งนาน ในที่สุดก็ได้คำตอบแล้ว", note: "오래 기다리거나 우여곡절 끝에 결과가 나왔을 때 씁니다." },
+
+  // ================= 고급 (30 · 실제 생활 표현) =================
+  { id: "h01", level: "고급", cat: "생활 뉘앙스", th: "ไม่น่าเชื่อเลย", pron: "마이 나 츠아 러이", rom: "mâi nâa chʉ̂a ləəi", ko: "믿기지가 않네 / 설마 그럴 줄이야", ex: "ไม่น่าเชื่อเลยว่าของจะหมดเร็วขนาดนี้", note: "깜짝 놀랐거나 예상과 완전히 다른 결과를 봤을 때 자연스럽게 터지는 말이에요." },
+  { id: "h02", level: "고급", cat: "생활 뉘앙스", th: "ก็ยังดี", pron: "꺼 양 디", rom: "kɔ̂ɔ yang dii", ko: "그나마 다행이네 / 그 정도면 괜찮지", ex: "กำไรไม่เยอะมาก แต่ก็ยังดีที่ได้ขายออก", note: "완벽하진 않지만 최악은 면해서 다행일 때 쓰는 아주 태국스러운 리액션." },
+  { id: "h03", level: "고급", cat: "생활 뉘앙스", th: "ไหนๆ ก็...", pron: "나이나이 꺼", rom: "nǎi-nǎi kɔ̂ɔ", ko: "이왕 ~한 김에 / 기왕 이렇게 된 거", ex: "ไหนๆ ก็มาแถวนี้แล้ว แวะกินข้าวด้วยกันเลยมั้ย", note: "기회나 상황을 자연스럽게 이어서 제안할 때 진짜 매일 쓰여요." },
+  { id: "h04", level: "고급", cat: "생활 뉘앙스", th: "ดัน", pron: "단", rom: "dan", ko: "하필 / 굳이 ~해 버리다", ex: "รีบจะออกบ้าน ดันลืมมือถือไว้อีก", note: "상황이 꼬이거나 의도와 다르게 엉뚱한 일을 저질렀을 때 동사 앞에 톡 넣으면 원어민 느낌이 확 살아요." },
+  { id: "h05", level: "고급", cat: "생활 뉘앙스", th: "แทบจะ", pron: "탭 짜", rom: "thɛ̂ɛp jà", ko: "거의 ~할 뻔 / 거의 ~다시피", ex: "วันนี้ยุ่งจนแทบจะไม่มีเวลากินข้าวเลย", note: "과장 섞어 힘든 상황이나 정도를 표현할 때 거의 매일 나옵니다." },
+  { id: "h06", level: "고급", cat: "생활 뉘앙스", th: "ซะงั้น", pron: "싸 응안", rom: "sá ngán", ko: "갑자기 그렇게 돼 버렸네 / 어이없게 ~네", ex: "อุตส่าห์รีบมา ร้านดันปิดซะงั้น", note: "기대와 다르게 황당하거나 김빠지게 끝날 때 문장 끝에 붙여요." },
+  { id: "h07", level: "고급", cat: "생활 뉘앙스", th: "อยู่ดีๆ", pron: "유 디디", rom: "yùu dii-dii", ko: "멀쩡히 있다가 갑자기 / 이유 없이", ex: "อยู่ดีๆ ฝนก็ตกหนักเลย ทั้งที่เมื่อกี้ยังแดดออกอยู่", note: "예고 없이 상황이 확 바뀔 때 쓰는 일상 단골 표현." },
+  { id: "h08", level: "고급", cat: "생활 뉘앙스", th: "เอาเข้าจริง", pron: "아오 카오 찡", rom: "ao khâo jing", ko: "막상 해 보니 / 실제로 따져 보면", ex: "ตอนแรกคิดว่ายาก แต่เอาเข้าจริงก็ไม่เท่าไหร่", note: "생각·계획과 실제 경험이 다를 때 꺼내는 아주 자연스러운 전환어." },
+  { id: "h09", level: "고급", cat: "생활 뉘앙스", th: "ว่าแต่ว่า", pron: "와 때 와", rom: "wâa tɛ̀ɛ wâa", ko: "그건 그렇고 / 근데 말이야", ex: "ว่าแต่ว่า พรุ่งนี้ว่างมั้ย", note: "앞 이야기를 정리하고 자연스럽게 화제를 바꿀 때 딱 좋아요." },
+  { id: "h10", level: "고급", cat: "생활 뉘앙스", th: "ก็แล้วกัน", pron: "꺼 래오 깐", rom: "kɔ̂ɔ lɛ́ɛo kan", ko: "그렇게 하기로 하자 / 이걸로 치자", ex: "งั้นเอาแบบนี้ก็แล้วกัน จะได้ไม่เสียเวลา", note: "대화를 깔끔하게 결론지으며 합의할 때 자주 씁니다." },
+
+  { id: "a11", level: "고급", cat: "대화·말투", th: "หัวร้อน", pron: "후아 런", rom: "hǔa rɔ́ɔn", ko: "열받다 / 욱하다 (뚜껑 열리다)", ex: "เจอลูกค้าเรื่องมากเมื่อกี้ หัวร้อนเลย แต่ก็ต้องใจเย็นๆ ไว้", note: "โกรธ보다 훨씬 생생하게 실제 생활에서 자주 쓰는 말." },
+  { id: "a12", level: "고급", cat: "대화·말투", th: "กั๊ก", pron: "깍", rom: "kák", ko: "간 보다 / 아껴 두고 다 안 주다", ex: "เขาพูดไม่หมดเหมือนกั๊กข้อมูลอะไรไว้อยู่", note: "정보·감정·물량을 일부러 쥐고 안 풀어 줄 때 쓰는 뉘앙스." },
+  { id: "a15", level: "고급", cat: "대화·말투", th: "เหวอ", pron: "워", rom: "wə̌ə", ko: "멍때리다 / 어리둥절해지다 (뇌정지)", ex: "พอเขาเปลี่ยนกติกา ทุกคนถึงกับเหวอไปเลย", note: "예상 못 한 말을 듣거나 황당해서 순간 멈추는 느낌." },
+  { id: "a16", level: "고급", cat: "대화·말투", th: "นอยด์", pron: "너이", rom: "nɔɔi", ko: "서운해지다 / 삐지고 신경 쓰이다", ex: "อย่าเพิ่งนอยด์เลยนะ เมื่อกี้ไม่ได้ตั้งใจพูดแบบนั้น", note: "친구·연인 사이에서 '괜히 기분 상하고 꽁한 상태'로 엄청 자주 써요." },
+  { id: "h11", level: "고급", cat: "대화·말투", th: "ไม่อยากยุ่ง", pron: "마이 약 융", rom: "mâi yàak yûng", ko: "엮이기 싫다 / 신경 쓰기 싫다", ex: "เรื่องนี้ซับซ้อนไป ไม่อยากยุ่งด้วยเลย", note: "ยุ่ง은 '바쁘다' 말고도 '남의 일에 관여하다·복잡해지다' 뜻으로 매일 써요." },
+  { id: "h12", level: "고급", cat: "대화·말투", th: "ใจหาย", pron: "짜이 하이", rom: "jai hǎai", ko: "마음이 철렁하다 / 섭섭하고 허전하다", ex: "ได้ยินข่าวนี้แล้วใจหายเลย ไม่คิดว่าจะไปเร็วจัง", note: "놀라서 철렁할 때, 또는 정든 사람이 떠날 때 허전한 감정 둘 다 표현해요." },
+  { id: "h13", level: "고급", cat: "대화·말투", th: "เสียดาย", pron: "씨아다이", rom: "sǐa-daai", ko: "아깝다 / 아쉽다", ex: "ของดีขนาดนี้ ไม่ได้ซื้อไว้ เสียดายจัง", note: "기회·돈·음식을 놓쳐서 아쉬울 때 정말 많이 쓰는 표현." },
+  { id: "h14", level: "고급", cat: "대화·말투", th: "คิดมาก", pron: "킷 막", rom: "khít mâak", ko: "생각이 너무 많다 / 혼자 쓸데없이 걱정하다", ex: "อย่าคิดมากเลย เรื่องแค่นี้เดี๋ยวก็ผ่านไป", note: "위로할 때 'อย่าคิดมาก(너무 신경 쓰지 마)' 세트로 진짜 자주 써요." },
+  { id: "h15", level: "고급", cat: "대화·말투", th: "ไม่ถือ", pron: "마이 트", rom: "mâi thʉ̌ʉ", ko: "신경 안 쓰다 / 괘념치 않다", ex: "พูดตรงๆ ได้เลย ผมไม่ถือครับ", note: "상대가 실수하거나 직설적으로 말할 때 쿨하게 넘기는 태국식 표현." },
+  { id: "h16", level: "고급", cat: "대화·말투", th: "ติดลม", pron: "띳 롬", rom: "tìt lom", ko: "신나서 멈추질 못하다 / 흥이 오르다", ex: "คุยกันจนติดลม รู้ตัวอีกทีก็เที่ยงคืนแล้ว", note: "수다·술자리·게임에 푹 빠져서 시간이 가는 줄 모를 때." },
+
+  { id: "a41", level: "고급", cat: "유사어·함정", th: "จำได้ vs นึกออก", pron: "짬 다이 vs 늑 억", rom: "jam dâi vs nʉ́k ɔ̀ɔk", ko: "기억하고 있다 vs (깜빡했다가) 떠올랐다", ex: "ชื่อร้านนี้ผมจำไม่ได้แล้ว แต่เดี๋ยวลองนึกออกก่อนนะ", note: "จำได้는 저장 유지 상태, นึกออก는 인출되는 순간." },
+  { id: "a42", level: "고급", cat: "유사어·함정", th: "เกรงใจ vs เกรงกลัว", pron: "끄렝짜이 vs 끄렝끌루아", rom: "kreeng-jai vs kreeng-klua", ko: "폐 끼칠까 배려하다 vs 두려워 조심하다", ex: "ไม่ต้องเกรงใจเลย ถามได้เต็มที่", note: "เกรงใจ는 태국 고유 정서, เกรงกลัว는 권위나 처벌에 대한 두려움." },
+  { id: "a43", level: "고급", cat: "유사어·함정", th: "แก้ไข vs เปลี่ยน", pron: "깨카이 vs 쁠리안", rom: "kɛ̂ɛ-khǎi vs plìan", ko: "부분 수정·고치다 vs 아예 다른 걸로 바꾸다", ex: "ข้อมูลผิดนิดหน่อย ขอแก้ไขก่อนส่งนะ", note: "오타·오류는 แก้ไข, 상품 교환·방향 전환은 เปลี่ยน." },
+  { id: "a44", level: "고급", cat: "유사어·함정", th: "คุ้มค่า vs ประหยัด", pron: "쿰카 vs 쁘라얏", rom: "khûm-khâa vs prà-yàt", ko: "가성비 좋다 vs 절약하다", ex: "ราคาสูงหน่อยแต่ใช้ได้นาน ถือว่าคุ้มค่ามาก", note: "비싸도 값어치 하면 คุ้มค่า, 지출 자체를 줄이면 ประหยัด." },
+  { id: "a45", level: "고급", cat: "유사어·함정", th: "สงสัย vs สับสน", pron: "쏭싸이 vs 쌉쏜", rom: "sǒng-sǎi vs sàp-sǒn", ko: "궁금하다·의심스럽다 vs 헷갈리다", ex: "ฉันสับสนระหว่างไซส์ EU กับ US นิดหน่อย", note: "의문·의심은 สงสัย, 둘이 뒤엉켜 혼란스러우면 สับสน." },
+  { id: "a47", level: "고급", cat: "유사어·함정", th: "ฟัง vs ได้ยิน", pron: "팡 vs 다이 인", rom: "fang vs dâi-yin", ko: "귀 기울여 듣다 vs (의도 없이) 들리다", ex: "เมื่อกี้ไม่ได้ยินเลย ช่วยพูดอีกทีได้ไหม", note: "한국어 '듣다'와 '들리다' 차이랑 똑같아요." },
+  { id: "a49", level: "고급", cat: "유사어·함정", th: "เล่า vs บอก", pron: "라오 vs 벅", rom: "lâo vs bɔ̀ɔk", ko: "맥락·스토리 풀다 vs 사실·결론 전하다", ex: "ช่วยเล่าให้ฟังหน่อยว่าเกิดอะไรขึ้น", note: "정보 전달은 บอก, 앞뒤 사연 썰 풀기는 เล่า." },
+  { id: "a50", level: "고급", cat: "유사어·함정", th: "เถียง vs แย้ง", pron: "티앙 vs 얭", rom: "thǐang vs yɛ́ɛng", ko: "말대꾸하며 다투다 vs 근거 있게 반박하다", ex: "ขอแย้งประเด็นนี้นิดนึงครับ", note: "말싸움 느낌 없이 의견 낼 땐 ขอแย้ง이 훨씬 자연스러워요." },
+  { id: "h17", level: "고급", cat: "유사어·함정", th: "ช้า vs สาย", pron: "차 vs 싸이", rom: "cháa vs sǎai", ko: "속도가 느리다 vs 약속·시간에 늦다", ex: "ขอโทษครับมาสาย แต่รถก็วิ่งช้ามากจริงๆ", note: "일상에서 '지각했다'고 할 땐 ช้า가 아니라 반드시 สาย!" },
+  { id: "h18", level: "고급", cat: "유사어·함정", th: "พัง vs เสีย", pron: "팡 vs 씨아", rom: "phang vs sǐa", ko: "완전히 부서지다·망하다 vs 고장 나다·상하다", ex: "แอร์เสียเมื่อคืน ส่วนมือถือทำตกจนหน้าจอพังเลย", note: "고장 난 가전·상한 음식은 เสีย, 박살 나거나 계획이 망한 건 พัง." }
+];
+
+function levelClass(lv) {
+  if (lv === "초급") return "lv-basic";
+  if (lv === "중급") return "lv-mid";
+  return "lv-high";
+}
+
+function getTodayStr() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+function getYesterdayStr() {
+  const d = new Date();
+  d.setDate(d.getDate() - 1);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+function formatDateLabel() {
+  const d = new Date();
+  const days = ["일", "월", "화", "수", "목", "금", "토"];
+  return `${d.getMonth() + 1}월 ${d.getDate()}일 (${days[d.getDay()]})`;
+}
+
+function lsGet(key, fallback) {
+  try {
+    const v = localStorage.getItem(key);
+    return v === null ? fallback : v;
+  } catch (e) {
+    return fallback;
+  }
+}
+function lsSet(key, val) {
+  try { localStorage.setItem(key, val); } catch (e) {}
+}
+function isMastered(id) { return lsGet(`tq_ok_${id}`, "0") === "1"; }
+function isWrong(id) { return lsGet(`tq_err_${id}`, "0") === "1"; }
+function getTodayDone() { return parseInt(lsGet(`tq_adv_day_${getTodayStr()}`, "0"), 10) || 0; }
+function addTodayDone() {
+  const today = getTodayStr();
+  const next = getTodayDone() + 1;
+  lsSet(`tq_adv_day_${today}`, String(next));
+  if (next >= DAILY_GOAL) {
+    const lastGoal = lsGet("tq_adv_last_goal_day", "");
+    if (lastGoal !== today) {
+      const prevStreak = parseInt(lsGet("tq_adv_streak", "0"), 10) || 0;
+      const newStreak = (lastGoal === getYesterdayStr()) ? prevStreak + 1 : 1;
+      lsSet("tq_adv_streak", String(newStreak));
+      lsSet("tq_adv_last_goal_day", today);
+    }
+  }
+}
+function getStreakDisplay() {
+  const lastGoal = lsGet("tq_adv_last_goal_day", "");
+  const s = parseInt(lsGet("tq_adv_streak", "0"), 10) || 0;
+  if (lastGoal === getTodayStr() || lastGoal === getYesterdayStr()) return s;
+  return 0;
+}
+
+let state = {
+  tab: "quiz",
+  level: lsGet("tq_level", "전체"),
+  cat: "전체",
+  dir: "th-ko",
+  quiz: { queue: [], idx: 0, score: 0, answered: false, chosenId: null, options: [], done: false },
+  wrong: { queue: [], idx: 0, score: 0, answered: false, chosenId: null, options: [], done: false }
+};
+
+function poolByLevel(lv) {
+  return lv === "전체" ? WORDS.slice() : WORDS.filter(w => w.level === lv);
+}
+function getAvailableCats() {
+  const seen = new Set();
+  const out = ["전체"];
+  poolByLevel(state.level).forEach(w => {
+    if (!seen.has(w.cat)) { seen.add(w.cat); out.push(w.cat); }
+  });
+  return out;
+}
+function getWrongWords() {
+  return poolByLevel(state.level).filter(w => isWrong(w.id));
+}
+function countMasteredInLevel() {
+  const p = poolByLevel(state.level);
+  const m = p.reduce((acc, w) => acc + (isMastered(w.id) ? 1 : 0), 0);
+  return { m, total: p.length };
+}
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function buildOptions(target) {
+  const sameLevel = WORDS.filter(w => w.id !== target.id && w.level === target.level && w.cat === target.cat);
+  const sameLevelAny = WORDS.filter(w => w.id !== target.id && w.level === target.level && w.cat !== target.cat);
+  const fallback = WORDS.filter(w => w.id !== target.id && w.level !== target.level);
+  const pool = shuffle(sameLevel).concat(shuffle(sameLevelAny)).concat(shuffle(fallback)).slice(0, 3);
+  return shuffle([target, ...pool]);
+}
+
+function startSession(mode) {
+  const base = poolByLevel(state.level).filter(w => state.cat === "전체" || w.cat === state.cat);
+  if (mode === "quiz") {
+    const unmastered = base.filter(w => !isMastered(w.id));
+    const source = unmastered.length >= DAILY_GOAL
+      ? shuffle(unmastered)
+      : shuffle(unmastered).concat(shuffle(base.filter(w => isMastered(w.id))));
+    const queue = source.slice(0, Math.min(DAILY_GOAL, base.length));
+    state.quiz = { queue, idx: 0, score: 0, answered: false, chosenId: null, options: queue.length ? buildOptions(queue[0]) : [], done: false };
+  } else {
+    const wrongPool = base.filter(w => isWrong(w.id));
+    const queue = shuffle(wrongPool);
+    state.wrong = { queue, idx: 0, score: 0, answered: false, chosenId: null, options: queue.length ? buildOptions(queue[0]) : [], done: false };
+  }
+}
+
+function speakThai(text, noteEl) {
+  if (noteEl) noteEl.textContent = "";
+  if (typeof window.speechSynthesis === "undefined") {
+    if (noteEl) noteEl.textContent = "이 화면에서는 자동 재생이 안 돼요. 한글 발음을 참고해 보세요.";
+    return;
+  }
+  try {
+    window.speechSynthesis.cancel();
+    const clean = text.replace(/\//g, " ").replace(/vs/g, " ").trim();
+    const u = new SpeechSynthesisUtterance(clean);
+    u.lang = "th-TH";
+    u.rate = 0.88;
+    const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+    const thVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith("th"));
+    if (thVoice) u.voice = thVoice;
+    else if (noteEl) noteEl.textContent = "기기에 태국어 음성이 없으면 무음일 수 있어요.";
+    window.speechSynthesis.speak(u);
+  } catch (e) {
+    if (noteEl) noteEl.textContent = "음성을 재생할 수 없어요. 아래 한글 발음을 참고해 주세요.";
+  }
+}
+
+function renderHero() {
+  document.getElementById("todayLabel").textContent = formatDateLabel();
+  document.getElementById("heroLabel").textContent = state.level === "전체" ? "전체 과정 · 오늘의 퀴즈" : `${state.level} 과정 · 오늘의 퀴즈`;
+  const done = getTodayDone();
+  document.getElementById("heroDone").textContent = String(Math.min(done, DAILY_GOAL));
+  const pct = Math.min(100, Math.round((done / DAILY_GOAL) * 100));
+  document.getElementById("heroBar").style.width = `${pct}%`;
+  document.getElementById("heroStreak").textContent = `${getStreakDisplay()}일`;
+  const { m, total } = countMasteredInLevel();
+  document.getElementById("heroMastered").textContent = `${m}/${total}`;
+
+  const wCount = getWrongWords().length;
+  const badge = document.getElementById("wrongBadge");
+  badge.textContent = String(wCount);
+  badge.classList.toggle("hide", wCount === 0);
+}
+
+function renderLevels() {
+  document.querySelectorAll("#levelSeg button").forEach(b => {
+    b.classList.toggle("active", b.dataset.level === state.level);
+  });
+}
+
+function renderCats() {
+  const cats = getAvailableCats();
+  if (!cats.includes(state.cat)) state.cat = "전체";
+  const el = document.getElementById("catChips");
+  el.innerHTML = "";
+  cats.forEach(cat => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip" + (state.cat === cat ? " active" : "");
+    b.textContent = cat;
+    b.addEventListener("click", () => {
+      state.cat = cat;
+      renderCats();
+      if (state.tab === "quiz") { startSession("quiz"); renderQuizCard("quiz"); }
+      else if (state.tab === "wrong") { startSession("wrong"); renderQuizCard("wrong"); }
+      else renderVocab();
+    });
+    el.appendChild(b);
+  });
+}
+
+function renderQuizCard(mode) {
+  const container = document.getElementById(mode === "quiz" ? "quizView" : "wrongView");
+  const s = state[mode];
+  container.innerHTML = "";
+
+  if (!s.queue.length) {
+    container.innerHTML = `<div class="empty">${mode === "wrong" ? "이 난이도에는 아직 틀린 문제가 없어요.<br>퀴즈를 풀면 오답이 자동으로 여기에 모여요." : "선택한 조건에 문제가 없어요."}</div>`;
+    return;
+  }
+
+  if (s.done) {
+    const pct = Math.round((s.score / s.queue.length) * 100);
+    const msg = pct === 100
+      ? "완벽해요! 이 정도 표현은 거뜬하시네요."
+      : pct >= 60
+      ? "좋아요! 헷갈린 표현만 오답 탭에서 가볍게 짚고 넘어가요."
+      : "예문이랑 뉘앙스를 한 번 짚어 두면 훨씬 잘 들려요.";
+    const box = document.createElement("div");
+    box.className = "done-box";
+    box.innerHTML = `
+      <div class="q-tag">${mode === "wrong" ? "오답 복습 완료" : "오늘의 퀴즈 완료"}</div>
+      <div class="done-score">${s.score} / ${s.queue.length}</div>
+      <p class="done-msg">${msg}</p>
+    `;
+    const again = document.createElement("button");
+    again.type = "button";
+    again.className = "primary-btn";
+    again.textContent = mode === "wrong" ? "남은 오답 다시 풀기" : "새 5문제 더 풀기";
+    again.addEventListener("click", () => { startSession(mode); renderQuizCard(mode); });
+    box.appendChild(again);
+
+    if (mode === "quiz" && getWrongWords().length > 0) {
+      const goWrong = document.createElement("button");
+      goWrong.type = "button";
+      goWrong.className = "ghost-btn";
+      goWrong.textContent = `오답 복습하기 (${getWrongWords().length}개)`;
+      goWrong.addEventListener("click", () => switchTab("wrong"));
+      box.appendChild(goWrong);
+    }
+    container.appendChild(box);
+    return;
+  }
+
+  const item = s.queue[s.idx];
+  const isThToKo = state.dir === "th-ko";
+
+  const meta = document.createElement("div");
+  meta.className = "q-meta";
+  meta.innerHTML = `
+    <div class="q-meta-left">
+      <span class="lv-pill ${levelClass(item.level)}">${item.level}</span>
+      <span class="q-tag">${item.cat} · ${s.idx + 1}/${s.queue.length}</span>
+    </div>
+  `;
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "mode-toggle";
+  toggle.textContent = isThToKo ? "태국어 → 뜻" : "뜻 → 태국어";
+  toggle.addEventListener("click", () => {
+    if (s.answered) return;
+    state.dir = isThToKo ? "ko-th" : "th-ko";
+    renderQuizCard(mode);
+  });
+  meta.appendChild(toggle);
+  container.appendChild(meta);
+
+  const stage = document.createElement("div");
+  stage.className = "q-stage";
+  const promptEl = document.createElement("h2");
+  promptEl.className = "q-prompt";
+  promptEl.textContent = isThToKo ? item.th : item.ko;
+  stage.appendChild(promptEl);
+
+  if (isThToKo && (item.level === "초급" || s.answered)) {
+    const sub = document.createElement("p");
+    sub.className = "q-sub";
+    sub.textContent = item.pron;
+    stage.appendChild(sub);
+    const rom = document.createElement("p");
+    rom.className = "q-roman";
+    rom.textContent = item.rom;
+    stage.appendChild(rom);
+  } else if (isThToKo) {
+    const sub = document.createElement("p");
+    sub.className = "q-sub";
+    sub.textContent = "문맥상 알맞은 뜻과 뉘앙스를 골라 보세요";
+    stage.appendChild(sub);
+  } else {
+    const sub = document.createElement("p");
+    sub.className = "q-sub";
+    sub.textContent = "이 뜻에 가장 정확한 태국어 표현은?";
+    stage.appendChild(sub);
+  }
+
+  const speakBtn = document.createElement("button");
+  speakBtn.type = "button";
+  speakBtn.className = "speak-btn";
+  speakBtn.innerHTML = `<svg class="glyph" style="width:16px;height:16px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.52.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5Z" fill="currentColor" stroke="none"/></svg><span>발음 듣기</span>`;
+  const ttsNote = document.createElement("div");
+  ttsNote.className = "tts-note";
+  speakBtn.addEventListener("click", () => speakThai(item.th, ttsNote));
+  if (isThToKo || s.answered) {
+    stage.appendChild(speakBtn);
+    stage.appendChild(ttsNote);
+  }
+  container.appendChild(stage);
+
+  const optWrap = document.createElement("div");
+  optWrap.className = "options";
+  s.options.forEach(opt => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "opt";
+    const labelWrap = document.createElement("div");
+    const mainTxt = document.createElement("div");
+    mainTxt.textContent = isThToKo ? opt.ko : opt.th;
+    labelWrap.appendChild(mainTxt);
+    if (!isThToKo && (item.level === "초급" || s.answered)) {
+      const subTxt = document.createElement("span");
+      subTxt.className = "opt-sub";
+      subTxt.textContent = opt.pron;
+      labelWrap.appendChild(subTxt);
+    }
+    btn.appendChild(labelWrap);
+
+    if (s.answered) {
+      btn.disabled = true;
+      if (opt.id === item.id) {
+        btn.classList.add("correct");
+        btn.insertAdjacentHTML("beforeend", `<svg class="glyph" style="width:18px;height:18px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>`);
+      } else if (opt.id === s.chosenId) {
+        btn.classList.add("wrong");
+        btn.insertAdjacentHTML("beforeend", `<svg class="glyph" style="width:18px;height:18px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>`);
+      }
+    } else {
+      btn.addEventListener("click", () => answer(mode, opt.id));
+    }
+    optWrap.appendChild(btn);
+  });
+  container.appendChild(optWrap);
+
+  if (s.answered) {
+    const ok = s.chosenId === item.id;
+    const exp = document.createElement("div");
+    exp.className = "explain";
+    exp.innerHTML = `
+      <div class="explain-head ${ok ? "ok" : "no"}">${ok ? "정답이에요!" : "정답과 뉘앙스를 확인해 보세요"}</div>
+      <div><strong>${item.th}</strong> · ${item.pron}</div>
+      <div class="explain-detail">${item.note}</div>
+      <div class="explain-ex">${item.ex}</div>
+    `;
+    container.appendChild(exp);
+
+    const nextBtn = document.createElement("button");
+    nextBtn.type = "button";
+    nextBtn.className = "primary-btn";
+    nextBtn.textContent = s.idx + 1 < s.queue.length ? "다음 문제" : "결과 보기";
+    nextBtn.addEventListener("click", () => {
+      if (s.idx + 1 < s.queue.length) {
+        s.idx += 1;
+        s.answered = false;
+        s.chosenId = null;
+        s.options = buildOptions(s.queue[s.idx]);
+      } else {
+        s.done = true;
+      }
+      renderQuizCard(mode);
+    });
+    container.appendChild(nextBtn);
+  }
+}
+
+function answer(mode, chosenId) {
+  const s = state[mode];
+  const item = s.queue[s.idx];
+  s.answered = true;
+  s.chosenId = chosenId;
+  const ok = chosenId === item.id;
+  if (ok) {
+    s.score += 1;
+    lsSet(`tq_ok_${item.id}`, "1");
+    lsSet(`tq_err_${item.id}`, "0");
+  } else {
+    lsSet(`tq_err_${item.id}`, "1");
+  }
+  if (mode === "quiz") addTodayDone();
+  renderHero();
+  renderQuizCard(mode);
+}
+
+function renderVocab() {
+  const q = (document.getElementById("vocabSearch").value || "").trim().toLowerCase();
+  const list = document.getElementById("vocabList");
+  list.innerHTML = "";
+
+  const rows = poolByLevel(state.level).filter(w => {
+    if (state.cat !== "전체" && w.cat !== state.cat) return false;
+    if (!q) return true;
+    return w.ko.toLowerCase().includes(q)
+      || w.th.toLowerCase().includes(q)
+      || w.pron.toLowerCase().includes(q)
+      || w.rom.toLowerCase().includes(q)
+      || w.note.toLowerCase().includes(q);
+  });
+
+  if (!rows.length) {
+    list.innerHTML = `<div class="empty">일치하는 표현이 없어요.</div>`;
+    return;
+  }
+
+  rows.forEach(w => {
+    const row = document.createElement("div");
+    row.className = "v-row" + (isMastered(w.id) ? " learned" : "");
+    row.innerHTML = `
+      <div class="v-main">
+        <div class="v-th">${w.th}</div>
+        <div class="v-pron">${w.pron}</div>
+      </div>
+      <div class="v-right">
+        <div class="v-ko">${w.ko}</div>
+        <div class="v-meta-line">
+          <span class="v-cat">${w.cat}</span>
+          <span class="lv-pill ${levelClass(w.level)}">${w.level}</span>
+        </div>
+      </div>
+    `;
+    row.addEventListener("click", () => {
+      speakThai(w.th, null);
+      const next = isMastered(w.id) ? "0" : "1";
+      lsSet(`tq_ok_${w.id}`, next);
+      row.classList.toggle("learned", next === "1");
+      renderHero();
+    });
+    list.appendChild(row);
+  });
+}
+
+function switchTab(tab) {
+  state.tab = tab;
+  document.querySelectorAll(".seg button").forEach(b => {
+    b.classList.toggle("active", b.dataset.tab === tab);
+  });
+  document.getElementById("quizView").classList.toggle("hide", tab !== "quiz");
+  document.getElementById("wrongView").classList.toggle("hide", tab !== "wrong");
+  document.getElementById("vocabView").classList.toggle("hide", tab !== "vocab");
+
+  if (tab === "quiz") {
+    if (!state.quiz.queue.length) startSession("quiz");
+    renderQuizCard("quiz");
+  } else if (tab === "wrong") {
+    startSession("wrong");
+    renderQuizCard("wrong");
+  } else {
+    renderVocab();
+  }
+}
+
+document.querySelectorAll("#levelSeg button").forEach(b => {
+  b.addEventListener("click", () => {
+    state.level = b.dataset.level;
+    lsSet("tq_level", state.level);
+    state.cat = "전체";
+    renderLevels();
+    renderHero();
+    renderCats();
+    if (state.tab === "quiz") { startSession("quiz"); renderQuizCard("quiz"); }
+    else if (state.tab === "wrong") { startSession("wrong"); renderQuizCard("wrong"); }
+    else renderVocab();
+  });
+});
+
+document.querySelectorAll(".seg button").forEach(b => {
+  b.addEventListener("click", () => switchTab(b.dataset.tab));
+});
+document.getElementById("vocabSearch").addEventListener("input", renderVocab);
+
+renderLevels();
+renderHero();
+renderCats();
+startSession("quiz");
+renderQuizCard("quiz");
+
+/* ---------- web/PWA extras (not part of the mini-app) ---------- */
+(function () {
+  var installBtn = document.getElementById("installBtn");
+  var installTip = document.getElementById("installTip");
+  var iconEl = installTip ? installTip.querySelector(".tip-icon") : null;
+  var deferredPrompt = null;
+
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    deferredPrompt = e;
+    if (installBtn) installBtn.classList.remove("hide");
+    if (iconEl) iconEl.classList.add("hide");
+  });
+
+  if (installBtn) {
+    installBtn.addEventListener("click", function () {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      deferredPrompt.userChoice.then(function (choice) {
+        if (choice && choice.outcome === "accepted") {
+          installTip.classList.add("hide");
+        }
+        deferredPrompt = null;
+        installBtn.classList.add("hide");
+        if (iconEl) iconEl.classList.remove("hide");
+      }).catch(function () {});
+    });
+  }
+
+  window.addEventListener("appinstalled", function () {
+    if (installTip) installTip.classList.add("hide");
+  });
+
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("./sw.js").catch(function () {});
+    });
+  }
+})();
+</script>
+</body>
+</html>
